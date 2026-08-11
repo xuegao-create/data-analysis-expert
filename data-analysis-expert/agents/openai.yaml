@@ -1,0 +1,4 @@
+interface:
+  display_name: "数据分析专家"
+  short_description: "面向产品与业务场景的可复算数据分析与正式报告工作流"
+  default_prompt: "Use $data-analysis-expert to analyze the provided business data and deliver an evidence-grounded Markdown report."
