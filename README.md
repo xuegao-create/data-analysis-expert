@@ -1,9 +1,19 @@
 # Data Analysis Expert
 
+> **Make every business conclusion traceable to the data, denominator, and calculation that produced it.**
+>
+> **让每个业务结论都能追溯到数据、口径和计算，而不是停在一张漂亮报表上。**
+
 [![Agent Skill](https://img.shields.io/badge/Agent-Skill-111827)](https://agentskills.io)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-A controlled data-analysis skill for product, business, and data-governance work. It turns a business question into a reproducible analysis contract, computes every reported number from the current data, and keeps facts, explanations, recommendations, and evidence limits separate.
+A polished report can still be analytically unsafe. The wrong grain, a drifting denominator, a partial file read, or a number copied from an earlier report can survive formatting and become a business decision.
+
+Data Analysis Expert turns the question into an explicit analysis contract before interpreting the result: scope, unit of analysis, metric definitions, denominators, risks, and acceptance conditions. It then reads the current data in full, computes reproducible evidence artifacts, checks the report's numbers against that evidence, and refuses conclusions the data cannot support.
+
+## The value
+
+The result is not merely an analysis that runs. It is an auditable chain from business question to calculation to conclusion—where facts, explanations, recommendations, and evidence limits remain distinct, and every reported number can be independently recalculated.
 
 ## What it covers
 
@@ -58,7 +68,7 @@ data-analysis-expert/
 
 ## 中文说明
 
-Data Analysis Expert 面向产品、业务和数据治理场景，强调全量读取、本轮实算、分子分母闭合、证据边界和业务可读性。数据不足时会明确降级或停止，不生成伪精确结论。
+Data Analysis Expert 防止“报表很漂亮，但数字无法复算”。它先把业务问题冻结为分析合同，明确范围、粒度、指标、分子分母和风险，再基于本轮数据全量读取、重新计算并核对报告数字。交付物不是孤立结论，而是从业务问题到计算证据再到建议的完整链路；数据不足时明确降级或停止，不制造伪精确答案。
 
 ## License
 
